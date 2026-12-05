@@ -1,0 +1,49 @@
+{
+  "name": "hstar-desktop",
+  "version": "1.0.0",
+  "description": "HSTAR desktop app: free AI chat in 140+ languages",
+  "author": "Panj Studio",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win",
+    "build:mac": "electron-builder --mac",
+    "build:linux": "electron-builder --linux"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "chat.hstar.desktop",
+    "productName": "HSTAR",
+    "icon": "build/icon.png",
+    "files": [
+      "main.js",
+      "offline.html",
+      "build/icon.png"
+    ],
+    "win": {
+      "target": "nsis",
+      "artifactName": "HSTAR-Setup.${ext}"
+    },
+    "mac": {
+      "target": {
+        "target": "dmg",
+        "arch": [
+          "x64",
+          "arm64"
+        ]
+      },
+      "category": "public.app-category.productivity",
+      "artifactName": "HSTAR-${arch}.${ext}"
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Network",
+      "artifactName": "HSTAR.${ext}"
+    }
+  }
+}
