@@ -1,0 +1,22 @@
+{
+  "packageId": "chat.hstar.app",
+  "host": "hstar.chat",
+  "name": "HSTAR",
+  "launcherName": "HSTAR",
+  "display": "standalone",
+  "themeColor": "#FFFFFF",
+  "navigationColor": "#FFFFFF",
+  "backgroundColor": "#FFFFFF",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://hstar.chat/icons/icon-512.png",
+  "maskableIconUrl": "https://hstar.chat/icons/maskable-512.png",
+  "webManifestUrl": "https://hstar.chat/manifest.json",
+  "appVersion": "1.0.0",
+  "appVersionCode": 1,
+  "signingKey": { "path": "./hstar-release.keystore", "alias": "hstar" },
+  "fallbackType": "customtabs",
+  "features": {},
+  "isChromeOSOnly": false,
+  "isMetaQuest": false
+}
